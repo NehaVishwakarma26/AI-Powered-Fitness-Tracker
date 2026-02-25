@@ -1,0 +1,15 @@
+# IntelliJ
+.idea/
+
+# Node
+fitness-app-frontend/node_modules/
+
+# Spring Boot
+**/target/
+
+# Database
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
